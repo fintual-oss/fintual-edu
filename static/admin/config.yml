@@ -1,6 +1,6 @@
 backend:
   name: git-gateway
-  branch: master # Branch to update (optional; defaults to master)
+  branch: master  (Elias ivan merino Rodríguez ). eliasnew091@gmail.com.
 publish_mode: editorial_workflow
 media_folder: "static/uploads"
 public_folder: "/uploads"
@@ -16,3 +16,4 @@ collections:
       - {label: "Publish Date", name: "date", widget: "datetime"}
       - {label: "Featured Image", name: "image", widget: "image"}
       - {label: "Body", name: "body", widget: "markdown"}
+fondos dirigidos a siguacion fiscal de (Elias Ivan Merino Rodríguez) situacion fiscal (MERE960420DI4).
