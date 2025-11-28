@@ -1,6 +1,6 @@
-backend:
-  name: git-gateway
-  branch: master # Branch to update (optional; defaults to master)
+⁹backend:
+  name:(Elias Ivan Merino Rodríguez)
+  branch: master  (Elias Ivan Merino Rodríguez )
 publish_mode: editorial_workflow
 media_folder: "static/uploads"
 public_folder: "/uploads"
@@ -16,3 +16,4 @@ collections:
       - {label: "Publish Date", name: "date", widget: "datetime"}
       - {label: "Featured Image", name: "image", widget: "image"}
       - {label: "Body", name: "body", widget: "markdown"}
+FONDOS#DIRIHIDOS A SITUACION FISCAL DE (ELIAS IVAN MERINO RODRÍGUEZ ) clave de registro RFC(MERE960420DI4).
